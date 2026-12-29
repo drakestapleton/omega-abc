@@ -7,7 +7,7 @@ Standalone Pure Seeded Omega (OM-2) + Lean 4 verification suite attacking ABC qu
 
 > **Honest Scope:** All open conjectures remain explicitly open unless unconditionally proved. Every claim in this repository is scoped strictly to the formally verified Lean 4 theorems, pure seeded `OM-2` witnesses, and hardware/audit receipts archived here.
 
-This repository is a dedicated standalone mirror of the **ABC Conjecture, Szpiro Ratio & Sato–Tate Collider** track from [`omega-principia`](https://interplane.io/drakestapleton/omega-principia), preserving canonical Owl Library of Liberty numbering while making every paper, Lean proof, pure-`.om` source, and receipt directly browsable.
+This repository is a dedicated standalone mirror of the **ABC Conjecture, Szpiro Ratio & Sato–Tate Collider** track from [`omega-principia`](https://github.com/drakestapleton/omega-principia), preserving canonical Owl Library of Liberty numbering while making every paper, Lean proof, pure-`.om` source, and receipt directly browsable.
 
 ## Track Summary
 - **3-Node `OMSC01` Capsules (`.omp`):** 2
